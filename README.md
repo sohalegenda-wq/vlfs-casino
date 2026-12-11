@@ -1,14 +1,14 @@
 # VLFS CASINO
 
-Apple-inspired responsive interface for VLFS virtual VL Cash.
+Telegram-inspired mobile game lobby for VLFS, based on supplied visual references.
 
-## Features
-- Crash: animated SVG aircraft, rising multiplier capped at x100, manual cashout, auto-cashout, risk presets, quick stake controls, recent rounds, session P/L, best multiplier, optional sound and reduced animation toggle.
-- Upgrade wheel: animated wheel with 10% win chance and x2 payout.
-- Browser-local demo wallet and history (localStorage).
-- Responsive mobile-first glass UI.
+## Included
+- Mobile-first Telegram Mini App-style home screen, purple/navy visual system, wallet header, bonus banner, live ticker and bottom navigation.
+- Game catalog: Upgrade, Cow arcade demo, Crash, Mines, Slots, Roulette.
+- Cases, tasks and bonus sections.
+- Crash with animated multiplier, manual and auto cashout (maximum x100).
+- Upgrade wheel, Mines grid with cashout, slots, roulette, arcade demo and case opening.
+- Local demo wallet in browser localStorage.
 
-## Deploy
-`npx wrangler deploy`
-
-This is a client-side demo. Outcomes and balances are not server-authoritative and must not be used as a real-money wallet. Production Telegram Mini App requires initData validation and server-side round settlement / atomic ledger.
+## Important
+This is a client-side prototype. Balances, rounds, bonuses, and outcomes are not server-authoritative; no real-money deposits or withdrawals. For production, implement Telegram initData validation and server-side settlement with an atomic wallet ledger.
