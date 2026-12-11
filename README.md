@@ -1,20 +1,14 @@
 # VLFS CASINO
 
-Премиальный мини-интерфейс VLFS на виртуальных монетах VL Cash.
+Apple-inspired responsive interface for VLFS virtual VL Cash.
 
-## Сейчас в прототипе
-- Апгрейдер: вращающееся колесо с зелёным сектором и выплатой x2.
-- Crash: SVG-самолёт, растущий коэффициент и случайная точка остановки, ограничение x100.
-- Локальный демо-баланс в localStorage.
-- Адаптивная тёмная тема с золотыми акцентами.
+## Features
+- Crash: animated SVG aircraft, rising multiplier capped at x100, manual cashout, auto-cashout, risk presets, quick stake controls, recent rounds, session P/L, best multiplier, optional sound and reduced animation toggle.
+- Upgrade wheel: animated wheel with 10% win chance and x2 payout.
+- Browser-local demo wallet and history (localStorage).
+- Responsive mobile-first glass UI.
 
-## Запуск локально
-Откройте `index.html` в браузере или запустите любой статический сервер.
+## Deploy
+`npx wrangler deploy`
 
-## Cloudflare Workers
-`worker.js` отдаёт тот же интерфейс как Worker. Деплой:
-```sh
-npx wrangler deploy
-```
-
-Все монеты демонстрационные. Сейчас баланс хранится только в браузере и не синхронизируется между устройствами. Для production нужны серверная игровая логика, Telegram WebApp initData validation, Durable Object/D1 и атомарный ledger.
+This is a client-side demo. Outcomes and balances are not server-authoritative and must not be used as a real-money wallet. Production Telegram Mini App requires initData validation and server-side round settlement / atomic ledger.
